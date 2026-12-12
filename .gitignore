@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+reports/
+.env
+.vscode/
+
+# Kept on this machine only
+full-stack-app/
+DONT_PUSH.md
+TODO.md
+START_HERE.md
+PROJECT_STRUCTURE.txt
+QUICKSTART.md
+SETUP.md
